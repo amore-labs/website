@@ -8,8 +8,8 @@ timestamp:
     - M. Pechenizkiy
     - S. Deng
   year: 2026
-  venue: "NeurIPS 2026 FMTS Workshop"
-  published_url: ""
+  venue: "NeurIPS 2026 Workshop on Foundation Models for Temporal Systems"
+  published_url: "https://arxiv.org/abs/2611.34848"
 
 vla_augm:
   title: "How (and How Not) to Use Data Augmentation in VLA Post-Training"
