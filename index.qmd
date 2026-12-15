@@ -23,11 +23,11 @@ Welcome to our lab on **<span style="color:#FF2400">A</span>dvanced <span style=
 
 <b>Our mission is to scientifically understand and build AI systems with advanced capabilities, make AI accessible to benefit all of humanity, and illuminate the world.</b>
 
-We invent new neural network architectures and train them in new ways to learn better and faster, study models systematically, and use our insights to automate this process so 
+We invent new neural network architectures and train them in new ways to learn better and faster, evaluate and study models systematically, and use our insights to automate this process so 
 that AI systems can self-assemble and optimize themselves. Everything we create is open-source and crafted with user-friendliness in mind.
 
 In this pursuit, we created [OpenML](https://www.openml.org), a global open platform with myriad curated datasets, AI models, and experiments, for streamlining machine learning research and 
-making it accessible to all. We perform cutting-edge research on Automated Machine Learning (AutoML), Meta-Learning, Continual Learning, Foundation Models, Open-Endedness, and related fields,
+making it accessible to all. We perform cutting-edge research on Foundation Models, Continual Learning, Open-Endedness, World Models, AI Scientists, Robotics, and related fields,
 and validate our methods in projects that tackle sustainable development goals, including health care, food security, and climate change.
 
 You can find our work in [top AI conferences and journals](publications/publications.html), and we take pride in [good engineering and open science](software/software.html) to build AI models and systems that are widely used by people every day.
@@ -37,6 +37,20 @@ We are integrated in the [Data and AI cluster](https://dai.win.tue.nl/), which d
 ## Recent highlights
 
 :::: {.masonry}
+
+::: {.box}
+
+#### 10 papers at NeurIPS 2026
+We're heading to NeurIPS in Sydney and Paris, [presenting 10 papers](https://www.linkedin.com/posts/amore-is-heading-to-neurips-2026-were-share-7512927672906305537-_s5R). Two papers in the main conference, including one spotlight, and eight papers with our very latest results in the workshops. 
+
+:::
+
+::: {.box}
+
+#### NeurIPS Spotlight on Uncertainty Quantification
+If you need to evaluate AI models with multiple metrics over time, with tight bounds on score uncertainty, we have the method for you! Fabian Denoodt will present his work as a [spotlight talk](https://arxiv.org/abs/2610.03727) in the main track of NeurIPS 2026.
+
+:::
 
 ::: {.box}
 

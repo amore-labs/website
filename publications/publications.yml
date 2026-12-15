@@ -1,3 +1,74 @@
+baker:
+  title: "Croissant Baker: Metadata Generation for Discoverable, Governable, and Reusable ML Datasets"
+  authors:
+    - Rafi Al Attrack
+    - Rajna Fani
+    - Sebastian Lobentanzer
+    - Joan Giner-Miguelez
+    - Debanshu Das
+    - Nobin Sarwar
+    - Rajat Ghosh
+    - Anwai Archit
+    - Surbhi Motghare
+    - Christina Conrad Parry
+    - Luis Oala
+    - Lara Grosso
+    - Joaquin Vanschoren
+    - Steffen Vogler
+    - Sujata Goswami
+    - Eric S. Rosenthal
+    - Marzyeh Ghassemi
+    - Matthew McDermott
+    - Tom Pollard 
+  year: 2026
+  venue: "Advances in Neural Information Processing Systems (NeurIPS 2026)"
+  published_url: "https://arxiv.org/abs/2605.15079"
+
+croissant-tasks:
+  title: "Croissant Tasks: A Metadata Format for Reproducible Machine Learning Evaluations"
+  authors:
+    - Omar Benjelloun
+    - Leonardo Martins Bianco
+    - Isabelle Guyon
+    - Thanh Gia Hieu Khuong
+    - Jonathan Lebensold
+    - Sebastian Lobentanzer
+    - Luis Oala
+    - Benedictus Kent Rachmat
+    - Ihsan Ullah
+    - Peyman Vahidi
+    - Joaquin Vanschoren
+  year: 2026
+  venue: "NeurIPS 2026 Workshop on AI Data Readiness for Scientific Discovery"
+  published_url: "https://arxiv.org/abs/2605.29786"
+
+cross-modal-forgetting-transfer:
+  title: "Cross-Modal Forgetting and Transfer in Unified Multimodal Post-Training"
+  authors:
+    - Francesco Colasurdo
+    - Ivan Slobozhan
+    - Joaquin Vanschoren
+    - Anna Vettoruzzo
+  year: 2026
+  venue: "NeurIPS 2026 Workshop on Continual Learning in the Era of Foundation Models and Embodied Agents"
+  published_url: "https://arxiv.org/abs/2610.23918"
+
+scaling-law-construction:
+  title: "Amortizing Scaling Law Construction Costs"
+  authors:
+    - Abhash Kumar Jha
+    - Diana Alexandra Onuţu
+    - Neeratyoy Mallik
+    - Swagatam Haldar
+    - Sam Laing
+    - Niccolò Ajroldi
+    - Shiwei Liu
+    - Joaquin Vanschoren
+    - Aaron Klein
+  year: 2026
+  venue: "NeurIPS 2026 Workshop on Foundations of Efficient Deep Learning"
+  published_url: "https://arxiv.org/abs/2609.05016"
+
 timestamp:
   title: "Put the World Back: Timestamps Matter in Time Series Reasoning"
   authors:
@@ -58,7 +129,7 @@ high_dim_cs:
      - J. Vanschoren
      - C. Naesseth
    year: 2026
-   venue: "Advances in Neural Information Processing Systems"
+   venue: "Advances in Neural Information Processing Systems (NeurIPS 2026)"
    published_url: "https://arxiv.org/abs/2610.03727"
    comment: "Spotlight"
 
