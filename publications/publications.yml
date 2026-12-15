@@ -42,7 +42,7 @@ croissant-tasks:
   venue: "NeurIPS 2026 Workshop on AI Data Readiness for Scientific Discovery"
   published_url: "https://arxiv.org/abs/2605.29786"
 
-cross-modal-forgetting-transfer:
+cross-modal:
   title: "Cross-Modal Forgetting and Transfer in Unified Multimodal Post-Training"
   authors:
     - Francesco Colasurdo
