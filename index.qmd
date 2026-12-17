@@ -9,6 +9,12 @@ Welcome to our lab on **<span style="color:#FF2400">A</span>dvanced <span style=
 
 :::: {.carousel}
 
+:::: {.carousel-item image="images/group_image4.webp"}
+:::
+
+:::: {.carousel-item image="images/group_image5.webp"}
+:::
+
 :::: {.carousel-item image="images/group_image3.webp"}
 :::
 
